@@ -1,0 +1,13 @@
+feature,coefficient,absolute_coefficient
+cat__position_type_asset_valuation,-2.6205701847854677,2.6205701847854677
+cat__position_type_loss_carryforward,1.6084114076871647,1.6084114076871647
+cat__position_type_r_and_d_credit,1.563846505973197,1.563846505973197
+num__knowledge_signal_count,1.4125173166086566,1.4125173166086566
+num__mentions_material_exposure,1.3568562660766381,1.3568562660766381
+num__mentions_related_party_review,1.2557234475198562,1.2557234475198562
+cat__position_type_deduction_timing,-1.16556297674312,1.16556297674312
+num__mentions_estimate_or_valuation,1.0467674795812805,1.0467674795812805
+num__mentions_timing_difference,-0.6411703846607479,0.6411703846607479
+cat__position_type_revenue_recognition,0.6179664085652015,0.6179664085652015
+num__mentions_weak_documentation,0.5545983832718453,0.5545983832718453
+num__revenue,-0.48006036058642837,0.48006036058642837
